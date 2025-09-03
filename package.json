@@ -1,0 +1,18 @@
+{
+  "name": "lecture2",
+  "version": "1.0.0",
+  "description": "1. `touch server.mjs` - creates a server.js file\r 2. `npm init -y`: (-y answers yes to all the questioned asked to auto populate) command to create package.json and auto populate",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.mjs",
+    "dev": "nodemon server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
